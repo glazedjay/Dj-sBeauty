@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Totally Normal Page</title>
+</head>
+<body style="text-align:center; margin-top:50px; font-family:sans-serif;">
+
+    <a href="secondpage.html" id="trollLink">Click me!</a>
+
+    <script>
+    document.getElementById("trollLink").addEventListener("click", function() {
+        console.log("User clicked the troll link at", new Date().toLocaleString());
+    });
+    </script>
+
+</body>
+</html>
